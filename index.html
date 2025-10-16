@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>DevJobs</title>
+</head>
+<body>
+    <div>
+        <header>
+            <nav class="navbar">
+                <a href="#" class="logoItem linkItem">DevJobs</a>
+                <a href="#" class="linkItem">Home</a>
+                <div class="navbarEndTags">
+                    <a href="#" class="linkItem">Post a Job</a>
+                    <a href="#" class="linkItem">Login</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="mainPage">
+            
+            <aside class="filterSidebar">
+                <h3>Role</h3>
+                <select name="Role" id="role" >
+                    <option value="frontend">Frontend</option>
+                    <option value="backend">Backend</option>
+                    <option value="fullstack">Full Stack</option>
+                </select>
+
+                <div class="techstack">
+                    <h3>Tech Stack</h3>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="html" id="html">
+                        <label for="html">Html</label>
+                    </div>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="css" id="css">
+                        <label for="css">CSS</label>
+                    </div>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="js" id="js">
+                        <label for="js">JS</label>
+                    </div>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="reactjs" id="reactjs">
+                        <label for="reactjs">ReactJs</label>
+                    </div>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="nodejs" id="nodejs">
+                        <label for="nodejs">NodeJS</label>
+                    </div>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="expressjs" id="expressjs">
+                        <label for="expressjs">ExpressJs</label>
+                    </div>
+                    
+                </div>
+
+                <div class="location">
+                    <h3>Location</h3>
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="hyderabad" id="hyderabad">
+                        <label for="hyderabad">Hyderabad</label>
+                    </div>
+
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="banglore" id="banglore">
+                        <label for="banglore">Banglore</label>
+                    </div>
+
+                    <div class="checkboxContainer">
+                        <input type="checkbox" name="remote" id="remote">
+                        <label for="remote">Remote</label>
+                    </div>
+                </div>
+                <h3>Experience</h3>
+                <select name="Experience Level" id="experience" >
+                    <option value="junior">Junior</option>
+                    <option value="senior">Senior</option>
+                </select>
+            </aside>
+            
+            <section class="jobListings">
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        ReactJs Developer
+                    </h2>
+                    <p class="companyName">Company Name: TechLabs</p>
+                    <p class="location">Location: Hyderabad</p>
+                    <p class="experience">Experience: Senior Developer</p>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JS</span>
+                        <span class="skill">ReactJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        ReactJs Developer
+                    </h2>
+                    <p class="companyName">Company Name: GhamaLabs</p>
+                    <p class="location">Location: Remote</p>
+                    <p class="experience">Experience: Senior Developer</p>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JS</span>
+                        <span class="skill">ReactJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        NodeJs Developer
+                    </h2>
+                    <p class="companyName">Company Name: TechLabs</p>
+                    <p class="location">Location: Hyderabad</p>
+                    <p class="experience">Experience: Senior Developer</p>
+                    <div class="skills">
+                        <span class="skill">JS</span>
+                        <span class="skill">NodeJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        Full Stack Developer
+                    </h2>
+                    <p class="companyName">Company Name: Nxtwave</p>
+                    <p class="location">Location: Banglore</p>
+                    <p class="experience">Experience: Junior Developer</p>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JS</span>
+                        <span class="skill">ReactJs</span>
+                        <span class="skill">NodeJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        Full Stack Developer
+                    </h2>
+                    <p class="companyName">Company Name: TechLabs</p>
+                    <p class="location">Location: Hyderabad</p>
+                    <p class="experience">Experience: Senior Developer</p>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JS</span>
+                        <span class="skill">ReactJs</span>
+                        <span class="skill">NodeJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        Backend Developer
+                    </h2>
+                    <p class="companyName">Company Name: Alibaba</p>
+                    <p class="location">Location: Remote</p>
+                    <p class="experience">Experience: Junior Developer</p>
+                    <div class="skills">
+                        <span class="skill">JS</span>
+                        <span class="skill">NodeJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        Frontend Developer
+                    </h2>
+                    <p class="companyName">Company Name: Google</p>
+                    <p class="location">Location: Hyderabad</p>
+                    <p class="experience">Experience: Senior Developer</p>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JS</span>
+                        <span class="skill">ReactJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+                
+                <article class="jobCard">
+                    <h2 class="jobHeading">
+                        Frontend Developer
+                    </h2>
+                    <p class="companyName">Company Name: Microsoft</p>
+                    <p class="location">Location: Banglore</p>
+                    <p class="experience">Experience: Junior Developer</p>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JS</span>
+                        <span class="skill">ReactJs</span>
+                    </div>
+                    <button class="applyButton" type="button">
+                        Apply Job
+                    </button>
+                </article>
+            </section>    
+
+        </main>
+
+
+        <footer>
+            © 2025 DevJobs. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
